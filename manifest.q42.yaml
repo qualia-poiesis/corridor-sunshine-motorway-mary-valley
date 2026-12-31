@@ -1,38 +1,81 @@
-schema: "yaml-ld-q42/v2"
-"@id": "https://qualia.poiesis.org/entities/corridor-sunshine-motorway-mary-valley"
-"@type": "HypermediaAssetManifest"
-name: "corridor-sunshine-motorway-mary-valley"
-slug: "corridor-sunshine-motorway-mary-valley"
-title: "Sunshine Motorway and Mary Valley hinterland road (OSM Surveyed)"
-domain: "made_world"
+'@context':
+  '@vocab': https://ns.civics.au/qualiadb/core#
+  qdb: https://ns.civics.au/qualiadb/core#
+  poiesis: https://ns.civics.au/poiesis/ontology#
+  dcterms: http://purl.org/dc/terms/
+schema: yaml-ld-q42/v2
+'@id': https://ns.civics.au/poiesis/entities/corridor-sunshine-motorway-mary-valley
+'@type': HypermediaAssetManifest
+name: corridor-sunshine-motorway-mary-valley
+slug: corridor-sunshine-motorway-mary-valley
+title: Sunshine Motorway and Mary Valley hinterland road (OSM Surveyed)
+domain: made_world
 fiction: false
 export_ai_tools: true
-dcterms:title: "Sunshine Motorway and Mary Valley hinterland road (OSM Surveyed)"
-dcterms:creator: "Timothy Charles Holborn"
-dcterms:license: "CC-BY-NC-ND-4.0"
+dcterms:title: Sunshine Motorway and Mary Valley hinterland road (OSM Surveyed)
+dcterms:creator: Timothy Charles Holborn
+dcterms:license: CC-BY-NC-ND-4.0
 human_rights_governance:
-  agreement_basis: "Permissive Commons and UDHR Article 27(2) / ICESCR Article 15(1)(c)"
+  agreement_basis: Permissive Commons and UDHR Article 27(2) / ICESCR Article 15(1)(c)
   moral_rights_protected: true
+  human_agency_custody: natural_person_author_stewardship
+multi_scale_layers:
+- L0Continuum
+- L1RigidArticulatedPgaXpbd
+- L2SoftBodyFluid
+- L3MolecularChemical
+- L4CellularBiological
+- L5EcologicalGeomorphic
+- L6QuantumPhysics
 computational_strata:
-  L0: "continuum_contact_ground_or_plinth_m64"
-  L1: "skl2_articulated_joint_tree"
-  L2: "soft_tissue_or_mechanism_mrp1"
-  L3: "material_chemistry_bsdf"
-  L4: "cellular_or_service_hygiene_layer"
-  L5: "ecological_or_civic_socket_graph"
-  L6_QuantumPhysics: "principled_bsdf_photonic_pbr_and_emf_coupling"
+  L0: road_formation_subgrade_and_terrain_continuum_m64
+  L1: static_geomorphic_crowned_carriageway_kerb_and_gantry
+  L2: stormwater_swale_runoff_and_bitumen_wetness_coupling
+  L3: asphalt_aggregate_granite_kerb_and_gravel_bsdf
+  L4: verge_embankment_soil_microbiome_interface
+  L5: regional_transport_corridor_and_aref_planting_sockets
+  L6_QuantumPhysics: principled_bsdf_retroreflective_signage_and_road_pbr
 artifacts:
-  hmc: "dist/corridor-sunshine-motorway-mary-valley.hmc"
-  primary_10d: "dist/corridor-sunshine-motorway-mary-valley-pbr.10d"
-  gtop_q42: "dist/corridor-sunshine-motorway-mary-valley-gtop.q42"
-  lore_q42: "dist/artefact.q42"
+  hmc: dist/corridor-sunshine-motorway-mary-valley.hmc
+  primary_10d: dist/corridor-sunshine-motorway-mary-valley-pbr.10d
+  base_10d: dist/corridor-sunshine-motorway-mary-valley.10d
+  lods:
+  - dist/lods/lod0.10d
+  - dist/lods/lod1.10d
+  - dist/lods/lod2.10d
+  derivatives:
+  - dist/derivatives/corridor-sunshine-motorway-mary-valley-film.10d
+  - dist/derivatives/corridor-sunshine-motorway-mary-valley-game.10d
+  - dist/derivatives/corridor-sunshine-motorway-mary-valley-cartoon.10d
+  index_q42: dist/index.q42
+  artefact_q42: dist/artefact.q42
+  actuation_vibe: source/actuation.vibe
+  actuation_vbc: dist/actuation.vbc
+  custodianship_n3: source/custodianship.n3
 odrl_policy:
-  policy_id: "PC-PAYDOWN-1.0"
+  policy_id: PC-PAYDOWN-1.0
   attribution_required: true
   free_for_natural_persons: true
   perpetual_fees_prohibited: true
-  author_attribution: "Copyright (c) 2026 Timothy Charles Holborn (CC BY-NC-ND 4.0)"
-maturity_tier: "M0"
-provenance:
-  was_derived_from: "urn:sha256:3520f20556f82a8f1b0a4d6f3020c862d5469abb1bb00ef4b072fbad54c62125"
-  pre_upgrade_sha256: "3520f20556f82a8f1b0a4d6f3020c862d5469abb1bb00ef4b072fbad54c62125"
+  author_attribution: Copyright (c) 2026 Timothy Charles Holborn (CC BY-NC-ND 4.0)
+maturity_tier: M0
+human_review_status: PENDING_HUMAN_REVIEW
+art_approval: PENDING_HUMAN_REVIEW
+spatial_boundaries:
+  aabb_min_m:
+  - -128.6206
+  - 0.0
+  - -591.1997
+  aabb_max_m:
+  - 105.8825
+  - 23.1034
+  - 580.1431
+  coordinate_frame: right_handed_y_up_meters
+geometry_metrics:
+  lod0_vertices: 3032
+  lod0_triangles: 3738
+  width_m: 234.503
+  height_m: 23.103
+  length_m: 1171.343
+  has_skl2_rig: false
+  spurious_skeletal_section: false

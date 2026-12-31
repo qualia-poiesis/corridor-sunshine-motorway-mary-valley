@@ -1,16 +1,16 @@
-@prefix qualia: <https://qualiadb.org/ontology/> .
-@prefix poiesis: <https://qualia.poiesis.org/ontology#> .
+@prefix qualia: <https://ns.civics.au/qualiadb/ontology#> .
+@prefix poiesis: <https://ns.civics.au/poiesis/ontology#> .
 @prefix dct: <http://purl.org/dc/terms/> .
 
-<https://qualia.poiesis.org/entities/corridor-sunshine-motorway-mary-valley> a poiesis:EngineeredArtefactTwin ;
+<https://ns.civics.au/poiesis/entities/corridor-sunshine-motorway-mary-valley> a poiesis:EngineeredArtefactTwin ;
     dct:title "Sunshine Motorway and Mary Valley hinterland road (OSM Surveyed)" ;
     dct:creator "Timothy Charles Holborn" ;
-    dct:source "OpenStreetMap 0.6 Vector Survey (c) OpenStreetMap contributors (ODbL-1.0)" ;
     dct:license <https://creativecommons.org/licenses/by-nc-nd/4.0/> ;
-    qualia:stratumL0 "plinth_contact_and_footing_strata_m64" ;
-    qualia:stratumL1 "skl2_door_louvre_flag_joint_tree" ;
-    qualia:stratumL2 "night_window_glow_and_louvre_mrp1" ;
-    qualia:stratumL3 "stone_metal_glass_and_timber_bsdf" ;
-    qualia:stratumL4 "public_foyer_hygiene_and_access" ;
-    qualia:stratumL5 "custodianship_and_aref_socket_graph" ;
-    qualia:stratumL6QuantumPhysics "principled_bsdf_photonic_pbr_and_architectural_emf_coupling" .
+    qualia:assetCategory "corridor" ;
+    qualia:stratumL0 "road_formation_subgrade_and_terrain_continuum_m64" ;
+    qualia:stratumL1 "static_geomorphic_crowned_carriageway_kerb_and_gantry" ;
+    qualia:stratumL2 "stormwater_swale_runoff_and_bitumen_wetness_coupling" ;
+    qualia:stratumL3 "asphalt_aggregate_granite_kerb_and_gravel_bsdf" ;
+    qualia:stratumL4 "verge_embankment_soil_microbiome_interface" ;
+    qualia:stratumL5 "regional_transport_corridor_and_aref_planting_sockets" ;
+    qualia:stratumL6QuantumPhysics "principled_bsdf_retroreflective_signage_and_road_pbr" .

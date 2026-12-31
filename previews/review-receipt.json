@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 43648,
-    "path": "\\\\?\\C:\\github\\poiesis\\corridor-sunshine-motorway-mary-valley\\dist\\corridor-sunshine-motorway-mary-valley.10d",
+    "path": "\\/?/<workspace>/poiesis/corridor-sunshine-motorway-mary-valley/dist/corridor-sunshine-motorway-mary-valley.10d",
     "sha256": "7f347912769182d1d8a08fd0400e60969267756433be1ff049b4594ba5e44e26"
   },
   "textures": {
