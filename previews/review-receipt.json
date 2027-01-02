@@ -2,21 +2,21 @@
   "projection": {
     "active_harmonic_order": 12,
     "bounds_max": [
-      252.0,
-      8.479999542236328,
-      252.0
+      257.0177307128906,
+      8.528520584106445,
+      257.0177307128906
     ],
     "bounds_min": [
-      -252.0,
-      0.0,
-      -252.0
+      -257.0177307128906,
+      -0.01589583232998848,
+      -257.0177307128906
     ],
     "camera_aspect": 1.0,
-    "camera_distance": 1005.8433837890625,
+    "camera_distance": 1025.86962890625,
     "camera_fit_margin": 1.0800000429153442,
     "camera_target": [
       0.0,
-      4.239999771118164,
+      4.256312370300293,
       0.0
     ],
     "colors": "canonical-SurfaceReading",
@@ -42,9 +42,9 @@
         0.40824830532073975
       ]
     },
-    "materials": "canonical-MAT1",
+    "materials": "canonical-MAT5",
     "normals": "authored",
-    "requested_camera_distance": 1005.8433837890625,
+    "requested_camera_distance": 1025.86962890625,
     "screen_space_ao_available": true,
     "screen_space_ao_radius_m": 0.05000000074505806,
     "screen_space_ao_samples": 12,
@@ -52,69 +52,74 @@
     "shadows_available": true,
     "tangents": "absent-renderer-derived",
     "texture_coordinates": "absent",
-    "triangle_count": 2192,
-    "vertex_count": 1114,
+    "triangle_count": 23808,
+    "vertex_count": 11922,
     "vertical_tan_half_fov": 0.4142135679721832
   },
   "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 43648,
-    "path": "\\/?/<workspace>/poiesis/corridor-sunshine-motorway-mary-valley/dist/corridor-sunshine-motorway-mary-valley.10d",
-    "sha256": "7f347912769182d1d8a08fd0400e60969267756433be1ff049b4594ba5e44e26"
+    "bytes": 325696,
+    "path": "\\\\?\\C:\\github\\poiesis\\corridor-sunshine-motorway-mary-valley\\dist\\corridor-sunshine-motorway-mary-valley.10d",
+    "sha256": "2b649974a956276389ccb3c6b4703df0bfd5dc158a4a82268b38e1fbfaad9b5e"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "asset_key": "outputs/corridor-sunshine-motorway-mary-valley.10d",
+    "auto_discovered": true,
+    "hmc_path": "\\\\?\\C:\\github\\poiesis\\corridor-sunshine-motorway-mary-valley\\dist\\corridor-sunshine-motorway-mary-valley.hmc",
+    "hmc_sha256": "789aab2a078740ed8538192b7fcf91eb5fe1b0c3e60626c25c5b4c1b20573745",
+    "requested": 0,
+    "resident": 0
   },
   "views": [
     {
-      "bytes": 142455,
-      "camera_distance_applied": 1005.8433837890625,
-      "camera_distance_requested": 1005.8433837890625,
+      "bytes": 667102,
+      "camera_distance_applied": 1025.86962890625,
+      "camera_distance_requested": 1025.86962890625,
       "camera_pitch": 0.2800000011920929,
       "camera_target": [
         0.0,
-        4.239999771118164,
+        4.256312370300293,
         0.0
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
-      "height": 2048,
-      "sha256": "a6046375d2486999626106dcbd74a680223dd3a84fd0bd082d4a16cb7412e37e",
-      "width": 2048
+      "height": 768,
+      "sha256": "525fbef639d37311ad821d81848adb65bee439ddfdb4f462a56b34a63d4c1230",
+      "width": 768
     },
     {
-      "bytes": 99520,
-      "camera_distance_applied": 1005.8433837890625,
-      "camera_distance_requested": 1005.8433837890625,
+      "bytes": 664426,
+      "camera_distance_applied": 1025.86962890625,
+      "camera_distance_requested": 1025.86962890625,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
         0.0,
-        4.239999771118164,
+        4.256312370300293,
         0.0
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
-      "height": 2048,
-      "sha256": "b39baea5a93935a5c009932d9fc8f47c200e89c5a8b9c31a15ba6ad43f3414d6",
-      "width": 2048
+      "height": 768,
+      "sha256": "df9ee8ec64f9691781aeff0b6174d7ae598413712d701fdc76eba38d7ac93b81",
+      "width": 768
     },
     {
-      "bytes": 94797,
-      "camera_distance_applied": 1005.8433837890625,
-      "camera_distance_requested": 1005.8433837890625,
+      "bytes": 663476,
+      "camera_distance_applied": 1025.86962890625,
+      "camera_distance_requested": 1025.86962890625,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
         0.0,
-        4.239999771118164,
+        4.256312370300293,
         0.0
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
-      "height": 2048,
-      "sha256": "aec4f9868539a25356673c3759b4951266c001bd62cbe32bd23f090f1e7893bd",
-      "width": 2048
+      "height": 768,
+      "sha256": "e10851b16924fa0c1796ed8e2aadc1cee6b417fc2e8c6b9fc34db5c7fdf1190a",
+      "width": 768
     }
   ]
 }
