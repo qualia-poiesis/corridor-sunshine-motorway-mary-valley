@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 325696,
-    "path": "\\\\?\\C:\\github\\poiesis\\corridor-sunshine-motorway-mary-valley\\dist\\corridor-sunshine-motorway-mary-valley.10d",
+    "path": "corridor-sunshine-motorway-mary-valley/dist/corridor-sunshine-motorway-mary-valley.10d",
     "sha256": "2b649974a956276389ccb3c6b4703df0bfd5dc158a4a82268b38e1fbfaad9b5e"
   },
   "textures": {
     "asset_key": "outputs/corridor-sunshine-motorway-mary-valley.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\poiesis\\corridor-sunshine-motorway-mary-valley\\dist\\corridor-sunshine-motorway-mary-valley.hmc",
+    "hmc_path": "corridor-sunshine-motorway-mary-valley/dist/corridor-sunshine-motorway-mary-valley.hmc",
     "hmc_sha256": "789aab2a078740ed8538192b7fcf91eb5fe1b0c3e60626c25c5b4c1b20573745",
     "requested": 0,
     "resident": 0
